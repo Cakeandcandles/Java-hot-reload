@@ -16,6 +16,8 @@ import javax.tools.JavaFileObject;
 import javax.tools.StandardJavaFileManager;
 import javax.tools.ToolProvider;
 
+import com.example.agent.asm.AppTransformer;
+
 import java.io.File;
 import java.io.IOException;
 
@@ -27,7 +29,9 @@ public class MainAgent {
     private static final Path CLASSPATH = Paths.get("/Users/cakeandcandles/OSS/hot-reload/demo/target/classes");
 
     public static void premain(String args, Instrumentation inst) throws Exception {
-        System.out.println("Agent loaded successfully (Watcher)");
+        System.out.println("Agent loaded successfully");
+        
+        inst.addTransformer(new AppTransformer(), true);
 
         WatchService watchService = FileSystems.getDefault().newWatchService();
 

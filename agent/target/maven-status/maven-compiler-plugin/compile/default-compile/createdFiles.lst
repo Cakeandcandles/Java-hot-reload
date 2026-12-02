@@ -1,3 +1,12 @@
+com/example/agent/asm/SafeClassWriter.class
 com/example/agent/MainAgent$1.class
-com/example/agent/ClassMonitor.class
+com/example/agent/runtime/Registry.class
 com/example/agent/MainAgent.class
+com/example/agent/runtime/ClassInfo.class
+com/example/agent/runtime/HrFields.class
+com/example/agent/asm/BodyRewriter.class
+com/example/agent/asm/VersionGenerator.class
+com/example/agent/asm/AppTransformer.class
+com/example/agent/runtime/FieldStore.class
+com/example/agent/asm/DispatchInjector.class
+com/example/agent/reload/Reloader.class
